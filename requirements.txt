@@ -9,7 +9,10 @@ langchain-huggingface
 sentence-transformers
 
 chromadb
+faiss-cpu
+
 tiktoken
+wikipedia
 python-dotenv
 
 pypdf
